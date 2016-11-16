@@ -1,4 +1,5 @@
 ## Busy v1.1 Private Beta
+Ingoing changes
 
 - [ ] Limit access of the site to signed user only
 - [ ] Login directly on Busy with Steem Connect modal
@@ -6,6 +7,7 @@
 - [ ] Comment and sub-comment with like button too
 
 ## Busy v1.2 Public Beta
+Release on Q1
 
 - [ ] Create a documentation for contributors
 - [ ] Bookmarks with instant update
