@@ -1,0 +1,14 @@
+## Busy v1.1 Private Beta
+
+- [ ] Limit access of the site to signed user only
+- [ ] Login directly on Busy with Steem Connect modal
+- [ ] Like button with post detail update
+- [ ] Comment and sub-comment with like button too
+
+## Busy v1.2 Public Beta
+
+
+- [ ] Create a documentation for contributors
+- [ ] Bookmarks with instant update
+- [ ] Favorites users and categories
+- [ ] Translate the website using Steem blockchain post
