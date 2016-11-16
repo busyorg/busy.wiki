@@ -7,8 +7,10 @@
 
 ## Busy v1.2 Public Beta
 
-
 - [ ] Create a documentation for contributors
 - [ ] Bookmarks with instant update
 - [ ] Favorites users and categories
 - [ ] Translate the website using Steem blockchain post
+- [ ] Multiple layouts (grid, list, feed)
+- [ ] Instant notifications on user like, follow
+- [ ] Drafts saved
