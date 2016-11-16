@@ -18,3 +18,4 @@ Release on Q1
 - [ ] Publish article with Draft.js
 - [ ] Drafts
 - [ ] Translate the website using Steem blockchain post
+- [ ] Reaction tabs on feed
