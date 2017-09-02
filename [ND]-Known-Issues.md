@@ -15,6 +15,7 @@ All these feature are not yet been implemented:
 - Wallet
 - Block an user
 - Edit profile
+- Drag and drop
 
 ### Incomplete
 
