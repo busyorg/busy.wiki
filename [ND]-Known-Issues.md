@@ -1,0 +1,26 @@
+### Not yet implemented
+
+All these feature are not yet been implemented:
+
+- Search
+- Notification
+- Voting slider
+- User suggestions on sidebar right
+- Discover more people on sidebar right
+- Page activity
+- NSFW filter
+- Report a post (downvote)
+- Edit post / comment
+- Delete post / comment
+- Wallet
+- Block an user
+- Edit profile
+
+### Incomplete
+
+Here is a list of features visible on the interface but not fully complete:
+
+- Page settings
+- Page drafts
+- Page bookmarks
+- Translations incomplete: 简体中文, Čeština, Español, Deutsch, Русский, 한국어, Nederlands, Svenska (https://translate.busy.org)
