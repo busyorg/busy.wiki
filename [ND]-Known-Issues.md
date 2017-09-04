@@ -35,3 +35,5 @@ Here is a list of features visible on the interface but not fully complete:
 - DTube, Youtube, SoundCloud and Twitch integrations
 - Drafts
 - Bookmarks
+- Transfer
+- List of likes
