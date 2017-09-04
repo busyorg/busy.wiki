@@ -38,3 +38,4 @@ Here is a list of features visible on the interface but not fully complete:
 - Transfer
 - List of likes
 - Image upload
+- Translations : English, French, Čeština, Polski
