@@ -37,3 +37,4 @@ Here is a list of features visible on the interface but not fully complete:
 - Bookmarks
 - Transfer
 - List of likes
+- Image upload
