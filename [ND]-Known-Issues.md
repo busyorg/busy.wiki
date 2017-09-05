@@ -42,3 +42,7 @@ Here is a list of features visible on the interface but not fully complete:
 - Page drafts
 - Page bookmarks
 - Translations incomplete: 简体中文, Čeština, Español, Deutsch, Русский, 한국어, Nederlands, Svenska (https://translate.busy.org)
+
+### Bug report
+
+Did you found an issue? Talk with us on Discord (https://discord.gg/G95rNZs) or contact directly @fabien somewhere.
