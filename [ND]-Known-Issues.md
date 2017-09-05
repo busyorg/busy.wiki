@@ -38,6 +38,7 @@ All these feature are not yet been implemented:
 
 Here is a list of features visible on the interface but not fully complete:
 
+- Render on mobile
 - Page settings
 - Page drafts
 - Page bookmarks
