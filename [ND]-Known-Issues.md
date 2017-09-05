@@ -1,3 +1,20 @@
+Busy 2 Alpha is out! Thank you to all of you who did a test and already have reported bugs and feedback. 
+
+### Current features
+
+- Like/unlike a post
+- Follow/unfollow an user
+- Comment
+- Post
+- Reblog
+- DTube, Youtube, SoundCloud and Twitch integrations
+- Drafts
+- Bookmarks
+- Transfer
+- List of likes
+- Image upload
+- Translations : English, French, Čeština, Polski
+
 ### Not yet implemented
 
 All these feature are not yet been implemented:
@@ -25,17 +42,3 @@ Here is a list of features visible on the interface but not fully complete:
 - Page drafts
 - Page bookmarks
 - Translations incomplete: 简体中文, Čeština, Español, Deutsch, Русский, 한국어, Nederlands, Svenska (https://translate.busy.org)
-
-### Current features
-
-- Like/unlike a post
-- Follow/unfollow an user
-- Comment
-- Post
-- DTube, Youtube, SoundCloud and Twitch integrations
-- Drafts
-- Bookmarks
-- Transfer
-- List of likes
-- Image upload
-- Translations : English, French, Čeština, Polski
