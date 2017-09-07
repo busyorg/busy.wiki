@@ -13,7 +13,7 @@ Busy 2 Alpha is out! Thank you to all of you who did a test and already have rep
 - Transfer
 - List of likes
 - Image upload
-- Translations : English, French, Čeština, Polski
+- Translations : English, French, Čeština, Polski, Русский
 
 ### Not yet implemented
 
@@ -42,7 +42,7 @@ Here is a list of features visible on the interface but not fully complete:
 - Page settings
 - Page drafts
 - Page bookmarks
-- Translations incomplete: 简体中文, Čeština, Español, Deutsch, Русский, 한국어, Nederlands, Svenska (https://translate.busy.org)
+- Translations incomplete: 简体中文, Čeština, Español, Deutsch, 한국어, Nederlands, Svenska (https://translate.busy.org)
 
 ### Bug report
 
