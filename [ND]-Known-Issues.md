@@ -12,6 +12,7 @@ Busy 2 Alpha is out! Thank you to all of you who did a test and already have rep
 - Bookmarks
 - Transfer
 - List of likes
+- Edit a post
 - Image upload
 - Translations : English, French, Čeština, Polski, Русский
 
@@ -27,7 +28,7 @@ All these feature are not yet been implemented:
 - Page activity
 - NSFW filter
 - Report a post (downvote)
-- Edit post / comment
+- Edit comment
 - Delete post / comment
 - Wallet
 - Block an user
