@@ -12,7 +12,7 @@ Busy 2 Alpha is out! Thank you to all of you who did a test and already have rep
 - Bookmarks
 - Transfer
 - List of likes
-- Edit a post
+- Edit a post / comment
 - Image upload
 - Translations : English, French, Čeština, Polski, Русский
 
@@ -23,17 +23,16 @@ All these feature are not yet been implemented:
 - Search
 - Notification
 - Voting slider
+- Drag and drop
 - User suggestions on sidebar right
 - Discover more people on sidebar right
 - Page activity
 - NSFW filter
 - Report a post (downvote)
-- Edit comment
 - Delete post / comment
 - Wallet
 - Block an user
 - Edit profile
-- Drag and drop
 
 ### Incomplete
 
