@@ -12,10 +12,11 @@ Busy 2 Alpha is out! Thank you to all of you who did a test and already have rep
 - Replies
 - Bookmarks
 - Transfer
-- List of likes
+- List of likes with value in $
 - Edit a post / comment
 - Image upload
 - Translations : English, French, Čeština, Polski, Русский
+- Draft, bookmarks and settings synchronised across devices
 
 ### Not yet implemented
 
