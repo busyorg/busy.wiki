@@ -2,16 +2,12 @@ Busy 2 Alpha is out! Thank you to all of you who did a test and already have rep
 
 ### Current features
 
-- Like/unlike a post
-- Follow/unfollow an user
-- Comment
-- Post
-- Reblog
+- Comment, post, like (upvote), reblog, follow
 - DTube, Youtube, SoundCloud and Twitch integrations
 - Drafts
 - Replies
 - Bookmarks
-- Transfer
+- Transfer modal
 - List of likes with value in $
 - Edit a post / comment
 - Image upload with select, paste or drag & drop
