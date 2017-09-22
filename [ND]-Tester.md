@@ -14,7 +14,7 @@ Busy 2 Alpha is out! Thank you to all of you who did a test and already have rep
 - Transfer
 - List of likes with value in $
 - Edit a post / comment
-- Image upload
+- Image upload with select, paste or drag & drop
 - Translations : English, French, Čeština, Polski, Русский
 - Draft, bookmarks and settings synchronised across devices
 
@@ -22,19 +22,19 @@ Busy 2 Alpha is out! Thank you to all of you who did a test and already have rep
 
 All these feature are not yet been implemented:
 
-- Search
-- Notification
+- Wallet
 - Voting slider
-- Drag and drop
+- Search (now redirect to Google search)
+- Notification
 - User suggestions on sidebar right
 - Discover more people on sidebar right
-- Page activity
+- Page activity (now redirect to steemd.com)
 - NSFW filter
+- Hide downvoted posts
 - Report a post (downvote)
 - Delete post / comment
-- Wallet
 - Block an user
-- Edit profile
+- Edit profile (now redirect to steemit.com)
 
 ### Incomplete
 
@@ -43,7 +43,6 @@ Here is a list of features visible on the interface but not fully complete:
 - Render on mobile
 - Page settings
 - Page drafts
-- Page bookmarks
 - Translations incomplete: 简体中文, Čeština, Español, Deutsch, 한국어, Nederlands, Svenska (https://translate.busy.org)
 
 ### Bug report
