@@ -11,7 +11,7 @@ Busy 2 Alpha is out! Thank you to all of you who did a test and already have rep
 - List of likes with value in $
 - Edit a post / comment
 - Image upload with select, paste or drag & drop
-- Translations : English, French, Čeština, Polski, Русский
+- Translations : English, French, Čeština, Polski, Русский, Svenska
 - Draft, bookmarks and settings synchronised across devices
 
 ### Not yet implemented
@@ -39,7 +39,7 @@ Here is a list of features visible on the interface but not fully complete:
 - Render on mobile
 - Page settings
 - Page drafts
-- Translations incomplete: 简体中文, Čeština, Español, Deutsch, 한국어, Nederlands, Svenska (https://translate.busy.org)
+- Translations incomplete: 简体中文, Čeština, Español, Deutsch, 한국어, Nederlands (https://translate.busy.org)
 
 ### Bug report
 
