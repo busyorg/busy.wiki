@@ -1,4 +1,6 @@
-You want to work on Busy solving issues? 
+You want to work on Busy solving issues? We reward contributors $20 worth in crypto for solving an issue. 
+
+### How to get in?
 
 #### If you don't know about Steem
 
