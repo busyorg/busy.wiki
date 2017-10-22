@@ -34,3 +34,9 @@ You need to create a PR to solve a specific issue that has been reported with th
 ### How to contact us?
 
 Join us in Discord https://discord.gg/G95rNZs
+
+### How to get started?
+
+- Pick up and issue here: https://github.com/busyorg/busy/issues?q=is%3Aopen+is%3Aissue+label%3A%22type%3A+Bug%22+project%3Abusyorg%2Fbusy%2F6 
+- Create a pull request which solve the issue and explain how you did it
+- When the pull request is merged, contact us
