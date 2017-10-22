@@ -12,3 +12,7 @@ You want to work on Busy solving issues? We reward contributors $20 worth in cry
 #### If you don't know about Busy
 
 * Go to https://nd.busy.org and login with your Steem account
+
+### How to get reward?
+
+You need to create a PR to solve a specific issue that has been reported with the label "type: Bug". When your PR has been merged, write a quick report on Utopian https://utopian.io/ with the reference of the PR.
