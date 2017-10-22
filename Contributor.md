@@ -37,6 +37,7 @@ Join us in Discord https://discord.gg/G95rNZs
 
 ### How to get started?
 
-- Pick up and issue here: https://github.com/busyorg/busy/issues?q=is%3Aopen+is%3Aissue+label%3A%22type%3A+Bug%22+project%3Abusyorg%2Fbusy%2F6 
-- Create a pull request which solve the issue and explain how you did it
-- When the pull request is merged, contact us
+1. Run Busy code in your localhost https://github.com/busyorg/busy
+2. Pick up an issue here: https://github.com/busyorg/busy/issues?q=is%3Aopen+is%3Aissue+label%3A%22type%3A+Bug%22+project%3Abusyorg%2Fbusy%2F6 
+3. Create a pull request which solve the issue and explain how you did it
+4. When the pull request is merged, contact us
