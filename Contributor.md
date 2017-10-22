@@ -2,6 +2,8 @@ You want to work on Busy solving issues? We reward contributors $20 worth in cry
 
 ### How to get in?
 
+Join us in Discord https://discord.gg/G95rNZs
+
 #### If you don't know about Steem
 
 * Learn about Steem on https://steem.io/
