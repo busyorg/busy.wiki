@@ -12,6 +12,20 @@ You want to work on Busy solving issues? We reward contributors $20 worth in cry
 #### If you don't know about Busy
 
 * Go to https://nd.busy.org and login with your Steem account
+* Read our blog https://nd.busy.org/@busy.org
+
+### What Busy code use?
+
+* React.js
+* Redux
+* Redux-thunk
+* Ant Design https://ant.design
+* Steem.js https://github.com/steemit/steem-js
+* Airbnb's ESLint config
+* LESS
+* Iconfont http://iconfont.cn/
+
+See our package.json https://github.com/busyorg/busy/blob/new-design/package.json
 
 ### How to get reward?
 
