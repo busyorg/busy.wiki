@@ -16,3 +16,7 @@ You want to work on Busy solving issues? We reward contributors $20 worth in cry
 ### How to get reward?
 
 You need to create a PR to solve a specific issue that has been reported with the label "type: Bug". When your PR has been merged, write a quick report on Utopian https://utopian.io/ with the reference of the PR.
+
+### How to contact us?
+
+Join us in Discord https://discord.gg/G95rNZs
