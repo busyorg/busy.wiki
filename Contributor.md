@@ -26,6 +26,12 @@ Join us in Discord https://discord.gg/G95rNZs
 * Create a Steem account https://steemit.com/pick_account
 * Play with Steem.js https://github.com/steemit/steem-js
 
+#### Waiting for account approval?
+
+Meanwhile your account get approved you can use this test account:
+username: `hellosteem`
+memo key: `5JQ5FHQv8FHk6F7gHvbtRZFPHTiKEcRN8o1FQag54FC4eoeC6ns`
+
 #### If you don't know about Busy
 
 * Go to https://nd.busy.org and login with your Steem account
