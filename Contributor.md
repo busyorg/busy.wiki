@@ -33,6 +33,8 @@ Meanwhile your account get approved you can use this test account:
 username: `hellosteem`
 memo key: `5JQ5FHQv8FHk6F7gHvbtRZFPHTiKEcRN8o1FQag54FC4eoeC6ns`
 
+You need to login in SteemConnect first here https://v2.steemconnect.com/dashboard before login in Busy 
+
 #### If you don't know about Busy
 
 * Go to https://nd.busy.org and login with your Steem account
