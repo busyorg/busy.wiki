@@ -2,6 +2,8 @@ You want to work on Busy solving issues? We reward contributors $20 worth in cry
 
 ### What Busy code use?
 
+* Node.js
+* Express
 * React.js
 * Redux
 * Redux-thunk
