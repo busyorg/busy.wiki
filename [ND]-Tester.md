@@ -13,11 +13,14 @@ Busy2 beta is out! Thank you to all of you who did a test and already have repor
 - Image upload with select, paste or drag & drop
 - Translations in 36 languages (https://crowdin.com/project/busy)
 - Draft, bookmarks and settings synchronised across devices 
+- Voting slider on feed
+- Wallet
 
 ## Not yet implemented
 
 All these feature are not yet been implemented:
 
+- Voting slider on post or comment
 - Search (now redirect to Google search)
 - Notifications
 - User suggestions on sidebar right
