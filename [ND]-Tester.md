@@ -18,8 +18,6 @@ Busy2 beta is out! Thank you to all of you who did a test and already have repor
 
 All these feature are not yet been implemented:
 
-- Wallet
-- Voting slider
 - Search (now redirect to Google search)
 - Notifications
 - User suggestions on sidebar right
