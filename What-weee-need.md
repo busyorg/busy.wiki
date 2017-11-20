@@ -14,9 +14,9 @@ This is the actual proposal of our designer: ![hero](https://cdn.discordapp.com/
 ![image.png](https://res.cloudinary.com/hpiynhbhq/image/upload/v1508967223/htidysiomteqjedustzu.png)
 
 #### Empty placeholders
-1: 404 page ¯\_(ツ)_/¯
-2: User don't have story yet https://busy.org/@undefined
-3: Feed is empty https://busy.org/trending/blablabla
+1: 404 page ¯\_(ツ)_/¯  
+2: User don't have story yet https://busy.org/@undefined  
+3: Feed is empty https://busy.org/trending/blablabla  
 
 #### Family
 Badger
