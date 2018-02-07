@@ -52,6 +52,6 @@ Join us in Discord https://discord.gg/G95rNZs
 ### How to get started?
 
 1. Run Busy code in your localhost https://github.com/busyorg/busy
-2. Pick up an issue here: https://github.com/busyorg/busy/issues?q=is%3Aopen+is%3Aissue+label%3A%22type%3A+Bug%22+project%3Abusyorg%2Fbusy%2F6 and add a comment when you start working on it so others developers know about it 
+2. Pick up an issue here: https://github.com/busyorg/busy/issues and add a comment when you start working on it so others developers know about it 
 3. Create a pull request which solve the issue and explain how you did it
 4. When the pull request is merged, contact us
