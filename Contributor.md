@@ -4,11 +4,12 @@ You want to work on Busy solving issues? We reward contributors $20 worth in cry
 
 * Node.js
 * Express
+* Yarn
 * React.js
 * Redux
 * Redux-thunk
 * Ant Design https://ant.design
-* Steem.js https://github.com/steemit/steem-js
+* LightRPC https://github.com/Sekhmet/lightrpc
 * Airbnb's ESLint config
 * LESS
 * Iconfont http://iconfont.cn/
