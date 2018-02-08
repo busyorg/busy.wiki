@@ -22,10 +22,17 @@ https://github.com/busyorg/busy
 
 ## 4: Work on Busy code
 
-If you wish to be recruited we will need from you at least 5 pull requests from you. After these 5 pull request we will let you know if we wish to go forward to the step 5: below. The chance we want you as core team member get reduced if we don't merge your PRs, if there is too much review iterations by core member in your PRs.
+If you wish to be recruited we will need from you at least 5 pull requests from you. There is some requirement for these PRs:
+
+1) One of these PR should integrate a design change.  
+2) One of these PR should reduce the size of the `app.min.js` file or reduce the number of line in Busy codebase without removing functionality.
+3) One should fix a bug.
+
+After these 5 pull request we will let you know if we wish to go forward to the step 5: below. The chance we want you as core team member get reduced if we don't merge your PRs, if there is too much review iterations by core member in your PRs. 
 
 ## 5: Start a 1 month test
 
 Great! You convinced us that we need you, at this point we can start a 1 month test and give you access to our Discord private channels. At the end of the 1 month test we will decide if we will recruit you for long term.
 
 ## 6: You are Busy core member
+We all get $5,000 salary in Busy team for a full time work paid in Steem cryptocurrency. You will get that for doing your 1 month test aswell.
