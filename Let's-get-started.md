@@ -35,4 +35,4 @@ After these 5 pull request we will let you know if we wish to go forward to the 
 Great! You convinced us that we need you, at this point we can start a 1 month test and give you access to our Discord private channels. At the end of the 1 month test we will decide if we will recruit you for long term.
 
 ## 6: You are Busy core member
-We all get $5,000 salary in Busy team for a full time work paid in Steem cryptocurrency. You will get that for doing your 1 month test aswell.
+We all get $5,000 salary in Busy team for a full time work paid in Steem cryptocurrency. You will get that for doing your 1 month test aswell. If this salary is under what you expect please contact us in 2019.
