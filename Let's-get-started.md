@@ -37,7 +37,7 @@ And next milestones mission here https://github.com/busyorg/busy/milestones
 
 If you are working in something please add a comment on the issue, propose an implementation to solve the issue and wait for a core member approval.
 
-After these 5 pull request we will let you know if we wish to go forward to the step 5: below.
+After these 5 pull request we will let you know if we wish to go forward to the step 5: below. We will give you $500 for 5 merged PRs.
 
 ## 5: Start a 1 month test
 
