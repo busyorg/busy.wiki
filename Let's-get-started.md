@@ -37,7 +37,7 @@ And next milestones mission here https://github.com/busyorg/busy/milestones
 
 If you are working in something please add a comment on the issue, propose an implementation to solve the issue and wait for a core member approval.
 
-After these 5 pull request we will let you know if we wish to go forward to the step 5: below. The chance we want you as core team member get reduced if we don't merge your PRs, if there is too much review iterations by core member in your PRs. You will get $500 worth of Steem for doing these 5 PRs.
+After these 5 pull request we will let you know if we wish to go forward to the step 5: below.
 
 ## 5: Start a 1 month test
 
