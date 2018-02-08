@@ -20,6 +20,7 @@ Read our blog here: https://busy.org/@busy.org
 
 ### A: Run Busy in your localhost
 https://github.com/busyorg/busy  
+Usage: https://github.com/busyorg/busy#usage
 
 ### B: Log in with your Steem account in your local Busy
 
