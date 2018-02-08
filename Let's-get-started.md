@@ -28,7 +28,7 @@ If you wish to be recruited we will need from you at least 5 pull requests from 
 2) One of these PR should reduce the size of the `app.min.js` file or reduce the number of line in Busy codebase without removing functionality.
 3) One should fix a bug.
 
-After these 5 pull request we will let you know if we wish to go forward to the step 5: below. The chance we want you as core team member get reduced if we don't merge your PRs, if there is too much review iterations by core member in your PRs. 
+After these 5 pull request we will let you know if we wish to go forward to the step 5: below. The chance we want you as core team member get reduced if we don't merge your PRs, if there is too much review iterations by core member in your PRs. You will get $500 worth of Steem for doing these 5 PRs.
 
 ## 5: Start a 1 month test
 
