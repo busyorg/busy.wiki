@@ -11,7 +11,7 @@ Steem Whitepaper: https://steem.io/SteemWhitePaper.pdf
 https://steemit.com/pick_account  
 Meanwhile your account get approved you can use this test account to login on https://busy.org:  
 username: `hellosteem` memo key: `5JQ5FHQv8FHk6F7gHvbtRZFPHTiKEcRN8o1FQag54FC4eoeC6ns`  
-You need to login in SteemConnect first here https://v2.steemconnect.com/dashboard before login in Busy
+You need to login in SteemConnect first here https://steemconnect.com/dashboard before login in Busy
 
 ## 2: Learn about Busy
 Read our blog here: https://busy.org/@busy.org
