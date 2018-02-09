@@ -39,7 +39,7 @@ You need to login in SteemConnect first here https://v2.steemconnect.com/dashboa
 #### If you don't know about Busy
 
 * Go to https://nd.busy.org and login with your Steem account
-* Read our blog https://nd.busy.org/@busy.org
+* Read our blog https://busy.org/@busy.org
 
 ### How to get reward?
 
