@@ -37,7 +37,7 @@ And next milestones mission here https://github.com/busyorg/busy/milestones
 
 If you are working in something please add a comment on the issue, propose an implementation to solve the issue and wait for a core member approval.
 
-After these 5 pull request we will let you know if we wish to go forward to the step 5: below. We will give you $500 for 5 merged PRs.
+We will give you $500 for 5 merged PRs and a report of your contribution in Utopian.io. After these 5 pull request we will let you know if we wish to go forward with you to the step 5: below. 
 
 ## 5: Start a 1 month test
 
@@ -45,3 +45,5 @@ Great! You convinced us that we need you, at this point we can start a 1 month t
 
 ## 6: You are Busy core member
 We all get $5,000 salary in Busy team for a full time work paid in Steem cryptocurrency. If this salary is under what you expect please contact us in 2019.
+
+PS: This document is subject to change a bit.
