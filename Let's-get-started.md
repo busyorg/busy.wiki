@@ -14,7 +14,7 @@ username: `hellosteem` memo key: `5JQ5FHQv8FHk6F7gHvbtRZFPHTiKEcRN8o1FQag54FC4eo
 You need to login in SteemConnect first here https://steemconnect.com/dashboard before login in Busy
 
 ## 2: Learn about Busy
-Read our blog here: https://busy.org/@busy.org
+Read our blog here: https://busy.org/@busy.org/busy-v2-is-now-in-public-beta and https://busy.org/@busy.org
 
 ## 3: Init Busy development workspace
 
