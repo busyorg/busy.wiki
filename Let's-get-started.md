@@ -8,7 +8,7 @@ Steem Bluepaper: https://steem.io/steem-bluepaper.pdf
 Steem Whitepaper: https://steem.io/SteemWhitePaper.pdf  
 
 ### B: Create a Steem account  
-https://signup.steemit.com/ 
+https://signup.steemit.com/  
 Meanwhile your account get approved you can use this test account to login on https://busy.org:  
 username: `hellosteem` memo key: `5JQ5FHQv8FHk6F7gHvbtRZFPHTiKEcRN8o1FQag54FC4eoeC6ns`  
 You need to login in SteemConnect first here https://steemconnect.com/dashboard before login in Busy
