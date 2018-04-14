@@ -1,4 +1,4 @@
-Busy is looking for 2 new React developer to grow his team, do you want to get hired in Busy core team as developer? Here is how to get started:
+Do you want to get hired in Busy core team as developer? Here is how to get started:
 
 ## 1: Get into Steem ecosystem
 
