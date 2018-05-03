@@ -39,9 +39,9 @@ User stories are part of an agile approach that helps shift the focus from writi
 User stories are short, simple descriptions of a feature told from the perspective of the person who desires the new capability, usually a user or customer of the system. They typically follow a simple template:
 As a **< type of user >**, I want **< some goal >** so that **< some reason >**.
 
- - As a user, I can vote for a witness 
- - As a new user, I can sign-up 
- - As a witness, I can see who voted for me
+ - As a **user**, I want **to vote for a witness**
+ - As a **new user**, I want **to be able to sign-up** so that **I can start using the platform**
+ - As a **witness**, I want **to see who voted for me**
 
 User stories will be defined as Cards in the Product Backlog (Trello)
 
